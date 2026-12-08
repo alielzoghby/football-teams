@@ -18,7 +18,7 @@ A small PHP + MySQL app for running football teams: register an account, sign in
 
 ## Run it locally
 
-1. Import `c9maryamJG.sql` into MySQL. It creates the `students`, `teams` and `players` tables.
+1. Import `c9maryamJG.sql` into MySQL. It creates the `students`, `teams` and `players` tables. The sample rows are anonymised: the student emails are `studentN@example.com` placeholders and every row uses the same test password hash, SHA-256 of `123456`.
 2. Point `db.php` at your database: set `$servername`, `$username`, `$password` and `$dbname`.
 3. Serve the folder with `php -S localhost:8000`, or copy it into XAMPP's `htdocs`.
 4. Open `registration.php` to create an account, then `login.php`.
