@@ -68,24 +68,24 @@ CREATE TABLE `students` (
 --
 
 INSERT INTO `students` (`id`, `name`, `email`, `password`) VALUES
-(5, 'mahmoud updated', 'mahmoudawd54@gmail.com', '358100c210df061db1f9a7a8945fa3140e169ddf67f7005c57c007647753e100'),
-(8, 'mohamed awd', 'mohamed@gmail.com', '358100c210df061db1f9a7a8945fa3140e169ddf67f7005c57c007647753e100'),
-(9, 'aly', 'mahmoudawd54@gmail.com', 'ef797c8118f02dfb649607dd5d3f8c7623048c9c063d532cc95c5ed7a898a64f'),
-(10, 'islam', 'islam@gmail.com', 'ef797c8118f02dfb649607dd5d3f8c7623048c9c063d532cc95c5ed7a898a64f'),
-(11, 'Aly Saad Ahmee', 'admin.MeanStack@gmail.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
-(12, 'Aly Saad Ahmee', 'ali.sdarwish97@gmail.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
-(21, 'Aly Saad Ahmee', 'ali.sdarwish97@gmail.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
-(22, 'Aly Saad Ahmee', 'ali.sdarwish97@gmail.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
-(23, 'Aly Saad Ahmee', 'ali.sdarwish97@gmail.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
-(24, 'Aly Saad Ahmee', 'ali.sdarwish97@gmail.com', 'f4bf9f7fcbedaba0392f108c59d8f4a38b3838efb64877380171b54475c2ade8'),
-(25, 'dsa', 'ali.sdarwish97@gmail.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
-(26, 'Aly Saad Ahmee', 'ali.sdarwishww97@gmail.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
-(27, 'Aly Saad Ahmee', 'Ali.Saad@i-score.com.eg', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
-(28, 'Redmi Buds 3 LITE Black', 's7@gmail.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
-(29, 'Aly Saad Ahmee', 'ali.sdarwish947@gmail.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
-(30, 'Aly Saad Ahmee', 'ali.sdarwish9227@gmail.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
-(31, 'Aly Saad Ahmee', 'ali.sdarwish97@gmail.comw', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
-(32, 'Aly Saad Ahmee', 'ali.sdarwish927@gmail.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92');
+(5, 'mahmoud updated', 'student1@example.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
+(8, 'mohamed awd', 'student2@example.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
+(9, 'aly', 'student3@example.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
+(10, 'islam', 'student4@example.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
+(11, 'Aly Saad Ahmee', 'student5@example.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
+(12, 'Aly Saad Ahmee', 'student6@example.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
+(21, 'Aly Saad Ahmee', 'student7@example.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
+(22, 'Aly Saad Ahmee', 'student8@example.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
+(23, 'Aly Saad Ahmee', 'student9@example.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
+(24, 'Aly Saad Ahmee', 'student10@example.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
+(25, 'dsa', 'student11@example.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
+(26, 'Aly Saad Ahmee', 'student12@example.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
+(27, 'Aly Saad Ahmee', 'student13@example.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
+(28, 'Redmi Buds 3 LITE Black', 'student14@example.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
+(29, 'Aly Saad Ahmee', 'student15@example.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
+(30, 'Aly Saad Ahmee', 'student16@example.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
+(31, 'Aly Saad Ahmee', 'student17@example.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92'),
+(32, 'Aly Saad Ahmee', 'student18@example.com', '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92');
 
 -- --------------------------------------------------------
 
